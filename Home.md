@@ -40,5 +40,5 @@ The schematics for the board can be downloaded from Digikey:
 
 1. Start Libero SoC and create a new project. Name it "M2S010-MKR-KIT_FirstProj"
 
-[[https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/img/name-proj.png]]
+[[img/name-proj.png]]
 
