@@ -39,11 +39,11 @@ The schematics for the board can be downloaded from Digikey:
 ## Gateware design using Libero SoC
 
 1. Start Libero SoC and create a new project. Name it
-**M2S010-MKR-KIT_FirstProj**
+"**M2S010-MKR-KIT_FirstProj**".
 
 [[img/name-proj.png]]
 
-2. Select **M2S010-TQ144** under "Device selection".
+2. Select "**M2S010-TQ144**" under "Device selection".
 
 [[img/select-fpga.png]]
 
