@@ -1,0 +1,44 @@
+# Getting started with the M2S010-MKR-KIT
+
+## Introduction
+
+This webpage outlines how to:
+
+- Create a new gateware project for the SmartFusion2 using Libero
+- Create a new MSS design using Libero SystemBuilder
+- Make the necessary top-level connections using Libero SmartDesign
+- Add constraints to a file
+- Running synthesis and place-and-route
+- Program the SmartFusion2 FPGA
+- Configure and export firmware for programming under Microsemi's SoftConsole
+- Configure the software project and create debug configurations
+- Debug on the SmartFusion2 MSS
+
+It is based heavily upon
+[DigiKey's Getting started guide](https://www.digikey.com/eewiki/display/microcontroller/Getting+Started+with+the+Microsemi+SmartFusion+2+Maker-Board), but in contrast to this
+provides a simpler design and requires only the M2S010-MKR-KIT itself.
+
+### Use cases
+
+* For first-time use using gateware and software design, the entire getting started
+guide is intended to be read sequentially. Reference gateware files can be found
+in the `Libero/` folder under the `Code<>` section.
+* For gateware-only design, only the [[gateware section|]] can be followed
+* For software-only design, only the [[software section|]] can be followed
+
+## Resources
+
+- [M2S010-MKR-KIT](https://www.digikey.com/product-detail/en/microsemi-corporation/M2S010-MKR-KIT/1100-1288-ND/6709124)
+- Microsemi Libero SoC v11.9
+- Microsemi SoftConsole v5.3
+- Project files under the Code section
+
+The schematics for the board can be downloaded from Digikey:
+- [M2S010-MKR-KIT Schematics](https://www.digikey.com/eewiki/download/attachments/64422068/DIGIKEY%20MAKER%20KIT%20REVA1_0_20170606.pdf)
+
+## Gateware design using Libero SoC
+
+1. Start Libero SoC and create a new project. Name it "M2S010-MKR-KIT_FirstProj"
+
+[[https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/img/name-proj.png]]
+
