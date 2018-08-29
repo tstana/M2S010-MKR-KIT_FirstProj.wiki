@@ -1,5 +1,12 @@
 # Getting started with the M2S010-MKR-KIT
 
+## Contents
+
+* [[Introduction|Home#Introduction]]
+  * [[Use-cases|Home#Use-cases]]
+* [[Resources|Home#Resources]]
+* [[Gateware design using Libero SoC|Home#Gateware-design-using-Libero-SoC]]
+
 ## Introduction
 
 This getting started guide outlines how to:
