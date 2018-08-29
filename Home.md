@@ -45,7 +45,7 @@ The simple MSS-based design shown below will be created. This design connects
 the MSS GPIO to the the device pins via the logic fabric; the pins finally
 connect to LEDs on the M2S010-MKR-KIT.
 
-[[img/liberodesign-simple.png]]
+[[img/design-simple.png]]
 
 Follow these steps to configure the design:
 
@@ -81,8 +81,8 @@ defaults.
 
 [[img/sysbuilder-startup.png]]
 
-9. In the **Peripherals** sub-window under System Builder , in the
-**Subsystems** pane, disable all peripherals in the. Enable **MSS_GPIO** and
+9. In the **Peripherals** sub-window under System Builder, in the
+**Subsystems** pane, disable all peripherals. Enable **MSS_GPIO** and
 click the configuration button next to the **Enable** tick-box.
 
 [[img/sysbuilder-periph.png]]
@@ -112,3 +112,27 @@ click **Next**.
 17. Click **Finish** in the Memory Map window. The System Builder design should
 now be finished.
 
+18. The generated MSS system should now appear in SmartDesign.
+
+[[img/smartdesign.png]]
+
+19. Select the **GPIO_FABRIC** interface, right-click and select **Promote to
+Top Level** in the pop-up menu. This will create an output port called
+**GPIO_FABRIC** and connect the MSS design to the port.
+
+20. Expand the *FAB_CCC_PINS** and **INIT_PINS** interfaces.
+
+21. Right-click **MSS_READY** and click **Mark Unused** in the pop-up-menu.
+
+22. Right-click **FAB_CCC_GL0** and click **Mark Unused** in the pop-up-menu.
+
+23. Right-click **FAB_CCC_LOCK** and click **Mark Unused** in the pop-up-menu.
+
+24. Right-click **INIT_DONE** and click **Mark Unused** in the pop-up-menu.
+
+25. Make a connection between the **POWER_ON_RESET_N** and **FAB_RESET_N** pins
+of the MSS using the **Connection mode** button in SmartDesign.
+
+26. Click **Generate component** in SmartDesign.
+
+[[img/smartdesign-buttons.png]]
