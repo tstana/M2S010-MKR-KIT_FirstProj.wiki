@@ -21,8 +21,7 @@ provides a simpler design and requires only the M2S010-MKR-KIT itself.
 ### Use cases
 
 * For first-time use using gateware and software design, the entire getting started
-guide is intended to be read sequentially. Reference gateware files can be found
-in the `Libero/` folder under the `Code<>` section.
+guide should be read sequentially.
 * For gateware-only design, only the [[gateware section|]] can be followed
 * For software-only design, only the [[software section|]] can be followed
 
@@ -31,19 +30,22 @@ in the `Libero/` folder under the `Code<>` section.
 - [M2S010-MKR-KIT](https://www.digikey.com/product-detail/en/microsemi-corporation/M2S010-MKR-KIT/1100-1288-ND/6709124)
 - Microsemi Libero SoC v11.9
 - Microsemi SoftConsole v5.3
-- Project files under the Code section
 
 The schematics for the board can be downloaded from Digikey:
 - [M2S010-MKR-KIT Schematics](https://www.digikey.com/eewiki/download/attachments/64422068/DIGIKEY%20MAKER%20KIT%20REVA1_0_20170606.pdf)
 
+Software and firmware files, for reference:
+- [MSS firmware project files](https://github.com/tstana/M2S010-MKR-KIT_FirstProj)
+- [[Libero project files]]
+
 ## Gateware design using Libero SoC
 
 1. Start Libero SoC and create a new project. Name it
-"**M2S010-MKR-KIT_FirstProj**".
+"**M2S010-MKR-KIT_FirstProj**" and click **Next**.
 
 [[img/name-proj.png]]
 
-2. Select "**M2S010-TQ144**" under "Device selection".
+2. Select "**M2S010-TQ144**". Click **Next**.
 
 [[img/select-fpga.png]]
 
