@@ -44,9 +44,15 @@ Software and firmware files, for reference:
 1. Start Libero SoC and create a new project. Name it
 "**M2S010-MKR-KIT_FirstProj**" and click **Next**.
 
-[[img/name-proj.png|alt=name-proj.png|link=img/name-proj.png|frameless|upright=0.5]]
+[[img/name-proj.png|alt=<name-proj.png>]]
 
 2. Select "**M2S010-TQ144**". Click **Next**.
 
-[[img/select-fpga.png]]
+[[img/select-fpga.png|alt=<select-fpga.png>]]
+
+3. Under **Device Settings**, click **Next** to accept the default settings.
+
+4. Select **Create a system builder based design** and click **Next**.
+
+[[img/design-template.png|alt=<design-template.png>]]
 
