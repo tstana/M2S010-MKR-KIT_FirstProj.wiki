@@ -6,7 +6,7 @@ This getting started guide outlines how to:
 
 - Create a new gateware project for the SmartFusion2 using Libero
 - Create a new MSS design using Libero SystemBuilder
-- Add custom gateware to the design **___TO BE ADDED___**
+- Add custom gateware to the design **------___TO BE ADDED___------**
 - Make the necessary top-level connections using Libero SmartDesign
 - Add constraints to a file
 - Running synthesis and place-and-route
@@ -60,6 +60,8 @@ Follow these steps to configure the design:
 
 3. Under **Device Settings**, click **Next** to accept the default settings.
 
+[[img/newproj-device-settings.png]]
+
 4. Select **Create a system builder based design** and click **Next**.
 
 [[img/newproj-design-template.png]]
@@ -79,5 +81,34 @@ defaults.
 
 [[img/sysbuilder-startup.png]]
 
+9. In the **Peripherals** sub-window under System Builder , in the
+**Subsystems** pane, disable all peripherals in the. Enable **MSS_GPIO** and
+click the configuration button next to the **Enable** tick-box.
 
+[[img/sysbuilder-periph.png]]
+
+10. Configure **GPIO_0** through **GPIO_7** as outputs connected to fabric, as
+shown below.
+
+[[img/sysbuilder-gpio-config.png]]
+
+11. Click **OK** in the MSS GPIO Configurator window and click **Next** back
+in System Builder.
+
+12. In the Clocks sub-window in System Builder, select **On-chip 25/50 MHz RC
+Oscillator**. Leave the rest of the settings to default (M3_CLK = 100 MHz) and
+click **Next**.
+
+[[img/sysbuilder-clocks.png]]
+
+13. Click **Next** in the Microcontroller sub-window to accept the defaults.
+
+14. Click **Next** in the SECDED sub-window to accept the defaults.
+
+15. Click **Next** in the Security sub-window to accept the defaults.
+
+16. Click **Next** in the Interrupts sub-window to accept the defaults.
+
+17. Click **Finish** in the Memory Map window. The System Builder design should
+now be finished.
 
