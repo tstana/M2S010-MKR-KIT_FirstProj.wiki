@@ -2,10 +2,11 @@
 
 ## Introduction
 
-This webpage outlines how to:
+This getting started guide outlines how to:
 
 - Create a new gateware project for the SmartFusion2 using Libero
 - Create a new MSS design using Libero SystemBuilder
+- Add custom gateware to the design **___TO BE ADDED___**
 - Make the necessary top-level connections using Libero SmartDesign
 - Add constraints to a file
 - Running synthesis and place-and-route
@@ -43,7 +44,7 @@ Software and firmware files, for reference:
 1. Start Libero SoC and create a new project. Name it
 "**M2S010-MKR-KIT_FirstProj**" and click **Next**.
 
-[[img/name-proj.png]]
+[[img/name-proj.png|alt=name-proj.png|upright=0.5|link=img/name-proj.png]]
 
 2. Select "**M2S010-TQ144**". Click **Next**.
 
