@@ -41,18 +41,39 @@ Software and firmware files, for reference:
 
 ## Gateware design using Libero SoC
 
+The simple MSS-based design shown below will be created. This design connects
+the MSS GPIO to the the device pins via the logic fabric; the pins finally
+connect to LEDs on the M2S010-MKR-KIT.
+
+[[img/liberodesign-simple.png]]
+
+Follow these steps to configure the design:
+
 1. Start Libero SoC and create a new project. Name it
 "**M2S010-MKR-KIT_FirstProj**" and click **Next**.
 
-[[img/name-proj.png|alt=<name-proj.png>]]
+[[img/newproj-name-proj.png]]
 
 2. Select "**M2S010-TQ144**". Click **Next**.
 
-[[img/select-fpga.png|alt=<select-fpga.png>]]
+[[img/newproj-select-fpga.png]]
 
 3. Under **Device Settings**, click **Next** to accept the default settings.
 
 4. Select **Create a system builder based design** and click **Next**.
 
-[[img/design-template.png|alt=<design-template.png>]]
+[[img/newproj-design-template.png]]
+
+5. No HDL sources or constraints will be added at this time. Click **Finish**.
+
+6. If you are prompted to select a constraint flow, choose **Enhanced Constraint
+Flow**.
+
+7. Libero will ask you to name the system. Give it the name "**test_system**"
+and click **OK**.
+
+[[img/sysbuilder-enter-sys-name.png]]
+
+8. 
+
 
