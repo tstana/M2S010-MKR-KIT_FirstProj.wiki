@@ -23,7 +23,7 @@ provides a simpler design and requires only the M2S010-MKR-KIT itself.
 
 * For first-time use using gateware and software design, the entire getting started
 guide should be read sequentially.
-* For gateware-only design, only the [[gateware section|]] can be followed
+* For gateware-only design, only the [[gateware section|home#gateware-design-using-libero-soc]] can be followed
 * For software-only design, only the [[software section|]] can be followed
 
 ## Resources
