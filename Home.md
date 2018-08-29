@@ -74,6 +74,10 @@ and click **OK**.
 
 [[img/sysbuilder-enter-sys-name.png]]
 
-8. 
+8. The System Builder startup window will appear. Click **Next** to accept the
+defaults.
+
+[[img/sysbuilder-startup.png]]
+
 
 
