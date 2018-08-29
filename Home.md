@@ -15,9 +15,10 @@ This getting started guide outlines how to:
 - Configure the software project and create debug configurations
 - Debug on the SmartFusion2 MSS
 
-It is based heavily upon
-[DigiKey's Getting started guide](https://www.digikey.com/eewiki/display/microcontroller/Getting+Started+with+the+Microsemi+SmartFusion+2+Maker-Board), but in contrast to this
-provides a simpler design and requires only the M2S010-MKR-KIT itself.
+It is based upon
+[DigiKey's Getting started guide](https://www.digikey.com/eewiki/display/microcontroller/Getting+Started+with+the+Microsemi+SmartFusion+2+Maker-Board), but covers the basic use
+of the M2S-MKR-KIT only, without the attached ESP peripherals. For using those peripherals,
+DigiKey's guide is more suitable.
 
 ### Use cases
 
