@@ -42,7 +42,7 @@ Software and firmware files, for reference:
 ## Gateware design using Libero SoC
 
 The simple MSS-based design shown below will be created. This design connects
-the MSS GPIO to the the device pins via the logic fabric; the pins finally
+the MSS GPIO to the device pins via the logic fabric; the pins finally
 connect to LEDs on the M2S010-MKR-KIT.
 
 [[img/design-simple.png]]
@@ -120,7 +120,7 @@ now be finished.
 Top Level** in the pop-up menu. This will create an output port called
 **GPIO_FABRIC** and connect the MSS design to the port.
 
-20. Expand the *FAB_CCC_PINS** and **INIT_PINS** interfaces.
+20. Expand the **FAB_CCC_PINS** and **INIT_PINS** interfaces.
 
 21. Right-click **MSS_READY** and click **Mark Unused** in the pop-up-menu.
 
@@ -131,8 +131,58 @@ Top Level** in the pop-up menu. This will create an output port called
 24. Right-click **INIT_DONE** and click **Mark Unused** in the pop-up-menu.
 
 25. Make a connection between the **POWER_ON_RESET_N** and **FAB_RESET_N** pins
-of the MSS using the **Connection mode** button in SmartDesign.
+of the MSS using the **Connection mode** button in SmartDesign (alternative:
+**Right-click > Connection mode** within the SmartDesign window).
 
-26. Click **Generate component** in SmartDesign.
+26. Save the design, then click the **Generate component** button in SmartDesign
+(alternative: **Right-click > Generate component** within the SmartDesign window).
 
 [[img/smartdesign-buttons.png]]
+
+27. In the **Design Flow** pane to the left of the Libero window, double-click
+**Synthesize**.
+
+28. You will see a number of warnings in the messages that refer to unused
+components and can be safely ignored.
+
+29. When synthesis has completed, double-click **Manage Constraints** in the
+Design Flow pane.
+
+30. Choose **New > Create New I/O Constraint from Root Module** and give the
+constraint a name (the one in the example design was given the name "**user**")
+and click **OK**. Libero will auto-generate a constraint file populated with the
+top-level ports from the block diagram.  
+
+31. Back in the Constraint Manager window, right-click the new constraint and
+click **Set as Target**.
+
+32. Tick the tick-box under **Place and Route** for the constraint.
+
+[[img/constraint-place-and-route.png]]
+
+33. Select **Edit > Edit with I/O Editor**.
+
+34. Make the following settings in the I/O Editor window:
+
+[[img/constraint-ioedit.png]]
+
+35. Save the constaints and close the I/O Editor.
+
+36. Back in the Design Flow pane, double-click **Place and Route**.
+
+37. When Place and Route has completed, run **Generate FPGA Array Data**.
+
+38. After the FPGA array data is generated, run **Generate Bitstream**.
+
+39. Connect the M2S010-MKR-KIT to a computer with a USB cable. Choose **Run
+PROGRAM Action** to load the configuration onto the board.
+
+40. Near the bottom of the Design Flow pane, select **Configure Firmware Cores**.
+
+41. Make sure all the available firmware is selected for generation. There
+should be one for each peripheral enabled at the beginning. Libero will ask to
+download any cores that are not already present on the computer.
+
+42. From the Design Flow pane, choose **Export Firmware**. Choose a location for
+the export and set the Software IDE to **SoftConsole 4.0**. This automatically
+selects the **Export hardware configuration and firmware drivers** setting.
