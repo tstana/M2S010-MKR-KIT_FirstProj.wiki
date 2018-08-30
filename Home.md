@@ -14,14 +14,14 @@ This getting started guide outlines how to:
 
 - Create a new gateware project for the SmartFusion2 using Libero
 - Create a new MSS design using Libero SystemBuilder
-- Add custom gateware to the design **------___TO BE ADDED___------**
+- (**------___TO BE ADDED___------**) Add custom gateware to the design
 - Make the necessary top-level connections using Libero SmartDesign
 - Add constraints to a file
 - Running synthesis and place-and-route
 - Program the SmartFusion2 FPGA
 - Configure and export firmware for programming under Microsemi's SoftConsole
 - Configure the software project and create debug configurations
-- Debug on the SmartFusion2 MSS
+- Run a debug configuration on the SmartFusion2 MSS
 
 It is based upon
 [DigiKey's Getting started guide](https://www.digikey.com/eewiki/display/microcontroller/Getting+Started+with+the+Microsemi+SmartFusion+2+Maker-Board), but covers the basic use
@@ -48,7 +48,7 @@ The schematics for the board can be downloaded from Digikey:
 
 Software and firmware files, for reference:
 - [MSS firmware project files](https://github.com/tstana/M2S010-MKR-KIT_FirstProj)
-- [[Libero project files]]
+- [Libero project files](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/Libero/M2S010-MKR-KIT_FirstProj_v1.0.zip)
 
 ## Gateware design using Libero SoC
 
@@ -236,7 +236,8 @@ and click **Import...**
 
 9. Browse to the `firmware/` directory under the gateware project directory,
 select it and click **OK**. (If you are only working with firmware design,
-you can grab the `firmware/` directory from the [[--ADDME-- Libero .zip archive --ADDME--]].)
+you can grab the `firmware/` directory from the
+[Libero .zip archive](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/Libero/M2S010-MKR-KIT_FirstProj_v1.0.zip).)
 
 [[img/softconsole-import-window-2.png|alt=softconsole-import-window-2.png]]
 
@@ -256,7 +257,7 @@ it lies under the "**test_software**" folder. Click **Finish**.
 
 13. The new source file should open. If it doesn't, open it by double-clicking it
 in the Project Explorer pane. Copy the following code to the file (or
-[[---ADDME--- download the main.c source file from the repository ---ADDME---]]
+[download the main.c source file from the repository](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/main.c)
 and copy it into the project folder):
 
 ```
@@ -374,4 +375,3 @@ then they will be turned on and off sequentially.
 30. Play around in the code to see changes taking effect. For example, change the
 division factor in the `delay()` function, build and debug the project again. Note
 that the build step is necessary prior to debugging.
-
