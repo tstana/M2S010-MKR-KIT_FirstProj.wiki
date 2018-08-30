@@ -6,6 +6,7 @@
   * [[Use-cases|Home#Use-cases]]
 * [[Resources|Home#Resources]]
 * [[Gateware design using Libero SoC|Home#Gateware-design-using-Libero-SoC]]
+* [[Firmware design using SoftConsole|Home#Firmware-design-using-SoftConsole]]
 
 ## Introduction
 
@@ -208,9 +209,9 @@ Follow these steps:
 
 1. Open SoftConsole and choose a convenient directory as the workspace.
 
-2. In SoftConsole, select **File > New > Project...**. Click **Next**.
+2. In SoftConsole, select **File > New > Project...**
 
-3. In the window that opens, select **C Project**.
+3. In the window that opens, select **C Project** and click **Next**.
 
 [[img/softconsole-newproj.png|alt=softconsole-newproj.png]]
 
@@ -225,7 +226,7 @@ project.
 6. Click **Next** to accept the default Toolchain settings.
 
 7. Your new project is created. Right-click it in the **Project Explorer** pane
-and click **Import...**.
+and click **Import...**
 
 [[img/softconsole-import-invoke.png|alt=softconsole-import-invoke.png]]
 
@@ -234,12 +235,13 @@ and click **Import...**.
 [[img/softconsole-import-window-1.png|alt=softconsole-import-window-1.png]]
 
 9. Browse to the `firmware/` directory under the gateware project directory,
-select it and click **OK**.
+select it and click **OK**. (If you are only working with firmware design,
+you can grab the `firmware/` directory from the [[<ADDME> Libero .zip archive </ADDME>]].)
 
 [[img/softconsole-import-window-2.png|alt=softconsole-import-window-2.png]]
 
-10. Click the **firmware folder tick-box** in the Import window, click the
-**Create top-level folder tick-box** and click **Finish**.
+10. Click the **firmware** folder tick-box in the Import window, click the
+**Create top-level folder** tick-box and click **Finish**.
 
 [[img/softconsole-import-window-3.png|alt=softconsole-import-window-3.png]]
 
