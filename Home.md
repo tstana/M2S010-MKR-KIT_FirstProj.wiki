@@ -2,11 +2,11 @@
 
 ## Contents
 
-* [[Introduction|Home#Introduction]]
-  * [[Use-cases|Home#Use-cases]]
-* [[Resources|Home#Resources]]
-* [[Gateware design using Libero SoC|Home#Gateware-design-using-Libero-SoC]]
-* [[Firmware design using SoftConsole|Home#Firmware-design-using-SoftConsole]]
+* [[Introduction|home#introduction]]
+  * [[Use-cases|home#use-cases]]
+* [[Resources|home#resources]]
+* [[Gateware design using Libero SoC|home#gateware-design-using-libero-soc]]
+* [[Firmware design using SoftConsole|home#firmware-design-using-softconsole]]
 
 ## Introduction
 
@@ -34,7 +34,7 @@ DigiKey's guide is more suitable.
 guide should be read sequentially.
 * For gateware-only design, only the [[gateware design section|home#gateware-design-using-libero-soc]]
 can be followed
-* For software-only design, only the [[firmware design section|Home#Firmware-design-using-SoftConsole]]
+* For software-only design, only the [[firmware design section|home#firmware-design-using-softconsole]]
 can be followed
 
 ## Resources
