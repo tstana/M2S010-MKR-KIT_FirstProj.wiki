@@ -236,7 +236,7 @@ and click **Import...**
 
 9. Browse to the `firmware/` directory under the gateware project directory,
 select it and click **OK**. (If you are only working with firmware design,
-you can grab the `firmware/` directory from the [[<ADDME> Libero .zip archive </ADDME>]].)
+you can grab the `firmware/` directory from the [[--ADDME-- Libero .zip archive --ADDME--]].)
 
 [[img/softconsole-import-window-2.png|alt=softconsole-import-window-2.png]]
 
@@ -246,4 +246,71 @@ you can grab the `firmware/` directory from the [[<ADDME> Libero .zip archive </
 [[img/softconsole-import-window-3.png|alt=softconsole-import-window-3.png]]
 
 11. Your **test_software** project is now ready for writing some code to blink
-the LEDs.
+the LEDs. Time to create a C file to contain our `main` function. Run **File >
+New > Source file**.
+
+12. In the window that appears, give the file the name "**main.c**" and make sure
+it lies under the "**test_software**" folder. Click **Finish**.
+
+[[img/softconsole-new-c-file.png|alt=softconsole-new-c-file.png]]
+
+13. The new source file should open. If it doesn't, open it by double-clicking it
+in the Project Explorer pane. Copy the following code to the file:
+
+```
+#include "firmware/drivers/mss_gpio/mss_gpio.h"
+#include "firmware/CMSIS/system_m2sxxx.h"
+
+static const mss_gpio_id_t LED[8] = {
+		MSS_GPIO_0, MSS_GPIO_1, MSS_GPIO_2, MSS_GPIO_3,
+		MSS_GPIO_4, MSS_GPIO_5, MSS_GPIO_6, MSS_GPIO_7,
+};
+
+void delay()
+{
+	int d = SystemCoreClock / 128;
+
+	while (d-- > 0)
+		;
+}
+
+int main(void)
+{
+	int i, current_val;
+
+	MSS_GPIO_init();
+
+	/* Init & turn on all LEDs */
+	for (i = 0; i < 8; i++) {
+		MSS_GPIO_config(LED[i], MSS_GPIO_OUTPUT_MODE);
+		MSS_GPIO_set_output(LED[i], 0);
+	}
+	delay();
+	delay();
+	delay();
+	delay();
+
+	/* Blink all LEDs on start up */
+	for (i = 0; i < 8; i++) {
+		for (current_val = 0; current_val < 8; ++current_val)
+			MSS_GPIO_set_output(LED[current_val], 1);
+		delay();
+		for (current_val = 0; current_val < 8; ++current_val)
+			MSS_GPIO_set_output(LED[current_val], 0);
+		delay();
+	}
+
+	/* Sequence-blink */
+	for (;;) {
+		for (i = 0; i < 8; i++) {
+			current_val = (MSS_GPIO_get_outputs() & (1 << LED[i])) ? 1 : 0;
+			MSS_GPIO_set_output(LED[i], current_val ^ 1);
+			delay();
+		}
+	}
+}
+```
+
+(Alternatively, you can [[---ADDME--- download the main.c source file ---ADDME---]]
+in the `Code<>` section and add it to the project by copying the file to the root of
+the project folder.)
