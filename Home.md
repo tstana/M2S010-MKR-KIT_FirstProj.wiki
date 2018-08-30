@@ -61,7 +61,7 @@ connect to LEDs on the M2S010-MKR-KIT.
 Follow these steps to configure the design:
 
 1. Start Libero SoC and create a new project. Name it
-"**M2S010-MKR-KIT_FirstProj**" and click **Next**.
+`M2S010-MKR-KIT_FirstProj` and click **Next**.
 
 [[img/newproj-name-proj.png]]
 
@@ -82,7 +82,7 @@ Follow these steps to configure the design:
 6. If you are prompted to select a constraint flow, choose **Enhanced Constraint
 Flow**.
 
-7. Libero will ask you to name the system. Give it the name "**test_system**"
+7. Libero will ask you to name the system. Give it the name `test_system`
 and click **OK**.
 
 [[img/sysbuilder-enter-sys-name.png]]
@@ -160,7 +160,7 @@ components and can be safely ignored.
 Design Flow pane.
 
 30. Choose **New > Create New I/O Constraint from Root Module** and give the
-constraint a name (the one in the example design was given the name "**user**")
+constraint a name (the one in the example design was given the name `user`)
 and click **OK**. Libero will auto-generate a constraint file populated with the
 top-level ports from the block diagram.  
 
@@ -215,7 +215,7 @@ Follow these steps:
 
 [[img/softconsole-newproj.png|alt=softconsole-newproj.png]]
 
-4. Name your software "**test_software**" and choose a location for the project.
+4. Name your software `test_software` and choose a location for the project.
 Click **Next** to create an Empty project using ARM Cross-GCC toolchain.
 
 [[img/softconsole-nameproj.png|alt=softconsole-nameproj.png]]
@@ -249,7 +249,7 @@ you can grab the `firmware/` directory from the [[--ADDME-- Libero .zip archive 
 the LEDs. Time to create a C file to contain our `main()` function. Run **File >
 New > Source file**.
 
-12. In the window that appears, give the file the name "**main.c**" and make sure
+12. In the window that appears, give the file the name `main.c` and make sure
 it lies under the "**test_software**" folder. Click **Finish**.
 
 [[img/softconsole-new-c-file.png|alt=softconsole-new-c-file.png]]
@@ -346,7 +346,7 @@ build button. The project should build successfully.
 23. In the file menu, click **Run > Debug Configurations...**.
 
 24. Double-click **GDB OpenOCD Debugging**. In the **Main** tab, name the new
-configuration "**test_software_Debug** and replace the backslash with a forward
+configuration `test_software_Debug` and replace the backslash with a forward
 slash in the **C/C++ Application** text box (this is to make the project
 portable on Linux).
 
