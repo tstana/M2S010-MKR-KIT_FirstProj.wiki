@@ -31,8 +31,10 @@ DigiKey's guide is more suitable.
 
 * For first-time use using gateware and software design, the entire getting started
 guide should be read sequentially.
-* For gateware-only design, only the [[gateware section|home#gateware-design-using-libero-soc]] can be followed
-* For software-only design, only the [[software section|]] can be followed
+* For gateware-only design, only the [[gateware design section|home#gateware-design-using-libero-soc]]
+can be followed
+* For software-only design, only the [[firmware design section|Home#Firmware-design-using-SoftConsole]]
+can be followed
 
 ## Resources
 
@@ -194,3 +196,52 @@ download any cores that are not already present on the computer.
 42. From the Design Flow pane, choose **Export Firmware**. Choose a location for
 the export and set the Software IDE to **SoftConsole 4.0**. This automatically
 selects the **Export hardware configuration and firmware drivers** setting.
+
+## Firmware design using SoftConsole
+
+Using the MSS system generated in the steps above, we can now proceed to writing
+some firmware to light the LEDs. We will use the firmware generated from Libero
+in the steps above along with some custom code to blink the LEDs on the
+M2S010-MKR-KIT.
+
+Follow these steps:
+
+1. Open SoftConsole and choose a convenient directory as the workspace.
+
+2. In SoftConsole, select **File > New > Project...**. Click **Next**.
+
+3. In the window that opens, select **C Project**.
+
+[[img/softconsole-newproj.png|alt=softconsole-newproj.png]]
+
+4. Name your software "**test_software**" and choose a location for the project.
+Click **Next** to create an Empty project using ARM Cross-GCC toolchain.
+
+[[img/softconsole-nameproj.png|alt=softconsole-nameproj.png]]
+
+5. Click **Next** to add the default Debug and Release configurations to the
+project.
+
+6. Click **Next** to accept the default Toolchain settings.
+
+7. Your new project is created. Right-click it in the **Project Explorer** pane
+and click **Import...**.
+
+[[img/softconsole-import-invoke.png|alt=softconsole-import-invoke.png]]
+
+8. In the Import window that opens, select **File System** and click **Next**.
+
+[[img/softconsole-import-window-1.png|alt=softconsole-import-window-1.png]]
+
+9. Browse to the `firmware/` directory under the gateware project directory,
+select it and click **OK**.
+
+[[img/softconsole-import-window-2.png|alt=softconsole-import-window-2.png]]
+
+10. Click the **firmware folder tick-box** in the Import window, click the
+**Create top-level folder tick-box** and click **Finish**.
+
+[[img/softconsole-import-window-3.png|alt=softconsole-import-window-3.png]]
+
+11. Your **test_software** project is now ready for writing some code to blink
+the LEDs.
