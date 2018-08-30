@@ -246,7 +246,7 @@ you can grab the `firmware/` directory from the [[--ADDME-- Libero .zip archive 
 [[img/softconsole-import-window-3.png|alt=softconsole-import-window-3.png]]
 
 11. Your **test_software** project is now ready for writing some code to blink
-the LEDs. Time to create a C file to contain our `main` function. Run **File >
+the LEDs. Time to create a C file to contain our `main()` function. Run **File >
 New > Source file**.
 
 12. In the window that appears, give the file the name "**main.c**" and make sure
@@ -255,7 +255,9 @@ it lies under the "**test_software**" folder. Click **Finish**.
 [[img/softconsole-new-c-file.png|alt=softconsole-new-c-file.png]]
 
 13. The new source file should open. If it doesn't, open it by double-clicking it
-in the Project Explorer pane. Copy the following code to the file:
+in the Project Explorer pane. Copy the following code to the file (or
+[[---ADDME--- download the main.c source file from the repository ---ADDME---]]
+and copy it into the project folder):
 
 ```
 #include "firmware/drivers/mss_gpio/mss_gpio.h"
@@ -311,6 +313,65 @@ int main(void)
 }
 ```
 
-(Alternatively, you can [[---ADDME--- download the main.c source file ---ADDME---]]
-in the `Code<>` section and add it to the project by copying the file to the root of
-the project folder.)
+14. Right-click the project in the Project Explorer pane and click **Properties**.
+
+15. In the Properties window that opens up, navigate to **C/C++ Build > Settings**.
+
+16. In the **Tool Settings** tab, navigate to **GNU ARM Cross C Linker > General**
+and click the **Add** button under **Script files (-T)**:
+
+[[img/softconsole-linker.png|alt=softconsole-linker.png]]
+
+17. In the window that opens up, add the relative path to the linker script:
+
+`../firmware/CMSIS/startup_gcc/debug-in-microsemi-smartfusion2-esram.ld`
+
+18. Under **GNU ARM Cross C Linker > Miscellaneous**, tick the
+**Use newlib-nano (--specs=nano.specs)** tick-box.
+
+19. Under **GNU ARM Cross C Compiler > Miscellaneous**, fill in the following
+in the **Other compiler flags** field:
+
+`--specs=cmsis.specs`
+
+20. In the **Toolchains** tab, tick **Create extended listing**.
+
+21. Click **Apply and Close**.
+
+22. Build the project by hitting **Ctrl+B** on your keyboard, or clicking the
+build button. The project should build successfully.
+
+[[img/softconsole-build-button.png|alt=softconsole-build-button.png]]
+
+23. In the file menu, click **Run > Debug Configurations...**.
+
+24. Double-click **GDB OpenOCD Debugging**. In the **Main** tab, name the new
+configuration "**test_software_Debug** and replace the backslash with a forward
+slash in the **C/C++ Application** text box (this is to make the project
+portable on Linux).
+
+[[img/softconsole-debug-conf-1.png]]
+
+25. In the **Debugger** tab, add the following text under **Config options**:
+
+`--command "set DEVICE M2S010" --file board/microsemi-cortex-m3.cfg`
+
+26. In the **Startup** tab, scroll down to the **Run/Restart Commands** section
+and disable the **Pre-run/Restart reset** tick-box.
+
+[[img/softconsole-debug-conf-2.png]]
+
+27. Plug the M2S010-MKR-KIT into a USB port and click **Debug**.
+
+28. The **Debug** window should appear and a breakpoint is set on entry to the
+`main()` function. Click the **Run** button to run the program.
+
+[[img/softconsole-debug-run.png|alt=softconsole-debug-run.png]]
+
+29. The LEDs should now be blinking. At first all LEDs will blink simultaneously,
+then they will be turned on and off sequentially.
+
+30. Play around in the code to see changes taking effect. For example, change the
+division factor in the `delay()` function, build and debug the project again. Note
+that the build step is necessary prior to debugging.
+
