@@ -257,8 +257,8 @@ it lies under the "**test_software**" folder. Click **Finish**.
 
 13. The new source file should open. If it doesn't, open it by double-clicking it
 in the Project Explorer pane. Copy the following code to the file (identical to
-that in [the main.c source file from the repository](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/v1.0/main.c)
-and copy it into the project folder):
+that in [the main.c source file from the
+repository](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/v1.0/main.c)):
 
 ```
 #include "firmware/drivers/mss_gpio/mss_gpio.h"
