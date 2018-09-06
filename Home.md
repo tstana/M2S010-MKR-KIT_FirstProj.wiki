@@ -7,6 +7,8 @@
 * [[Resources|home#resources]]
 * [[Gateware design using Libero SoC|home#gateware-design-using-libero-soc]]
 * [[Firmware design using SoftConsole|home#firmware-design-using-softconsole]]
+  * [[Programming the FPGA using FlashPro|home#programming-the-fpga-using-flashpro]]
+  * [[Creating your first Softconsole project|home#creating-your-first-softconsole-project]]
 
 ## Introduction
 
@@ -230,8 +232,8 @@ if you already have an existing project).
 
 [[img/flashpro-config-dev.png|alt=flashpro-config-dev.png]]
 
-5. Click on the **Browse** button next to **load programming file** and browse to the
-location of your **test_system.stp** file.
+5. Click on the **Browse** button next to **load existing programming file** and
+browse to the location of your **test_system.stp** file.
 
 [[img/flashpro-load-prog-file.png|alt=flashpro-load-prog-file.png]]
 
