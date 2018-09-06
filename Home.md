@@ -205,6 +205,44 @@ some firmware to light the LEDs. We will use the firmware generated from Libero
 in the steps above along with some custom code to blink the LEDs on the
 M2S010-MKR-KIT.
 
+### Programming the FPGA using FlashPro
+
+In case you are only developing firmware for the SmartFusion2 MSS and have not yet
+downloaded the binary to the FPGA (done in Step 38 above), you can use the STAPL
+file exported from Libero and FlashPro to do this.
+
+1. Save the contents of the [STAPL programming file at this
+location](https://raw.githubusercontent.com/tstana/M2S010-MKR-KIT_FirstProj/master/Libero/test_system.stp)
+to a new file called **test_system.stp**. In Firefox, for example, this is a simple
+**Right click > Save Page As...** command. In other browsers, you may need to copy
+and paste the file's contents into a new file.
+
+2. Start FlashPro and click on **New project** when UI has loaded (or **Open project**
+if you already have an existing project).
+
+[[img/flashpro-newproj-1.png|alt=flashpro-newproj-1.png]]
+
+3. Select your project name and location.
+
+[[img/flashpro-newproj-2.png|alt=flashpro-newproj-2.png]]
+
+4. Click on **Configure device**.
+
+[[img/flashpro-config-dev.png|alt=flashpro-config-dev.png]]
+
+5. Click on the **Browse** button next to **load programming file** and browse to the
+location of your **test_system.stp** file.
+
+[[img/flashpro-load-prog-file.png|alt=flashpro-load-prog-file.png]]
+
+6. Make sure that the mode is in **Basic**, and the action is **Program**. If the
+board was programmed earlier, you can verify the version with **Verify**.
+
+7. Click on **Program** and make sure that the output screen at the bottom of the
+FlashPro window does not contain any errors.
+
+### Creating your first SoftConsole project
+
 Follow these steps:
 
 1. Open SoftConsole and choose a convenient directory as the workspace.
