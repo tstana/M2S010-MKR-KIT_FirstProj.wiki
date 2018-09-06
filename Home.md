@@ -256,8 +256,8 @@ it lies under the "**test_software**" folder. Click **Finish**.
 [[img/softconsole-new-c-file.png|alt=softconsole-new-c-file.png]]
 
 13. The new source file should open. If it doesn't, open it by double-clicking it
-in the Project Explorer pane. Copy the following code to the file (or
-[download the main.c source file from the repository](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/master/main.c)
+in the Project Explorer pane. Copy the following code to the file (identical to
+that in [the main.c source file from the repository](https://github.com/tstana/M2S010-MKR-KIT_FirstProj/blob/v1.0/main.c)
 and copy it into the project folder):
 
 ```
