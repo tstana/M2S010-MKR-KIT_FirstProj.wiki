@@ -4,8 +4,13 @@
 
 * [[Introduction|home#introduction]]
   * [[Use-cases|home#use-cases]]
+
 * [[Resources|home#resources]]
+
 * [[Gateware design using Libero SoC|home#gateware-design-using-libero-soc]]
+  * [[Programming the FPGA using Libero|home#programming-the-fpga-using-libero]]
+  * [[Exporting the bitstream for programming using FlashPro|home#Exporting-the-bitstream-for-programming-using-flashpro]]
+
 * [[Firmware design using SoftConsole|home#firmware-design-using-softconsole]]
   * [[Programming the FPGA using FlashPro|home#programming-the-fpga-using-flashpro]]
   * [[Creating your first Softconsole project|home#creating-your-first-softconsole-project]]
@@ -187,18 +192,43 @@ click **Set as Target**.
 
 38. After the FPGA array data is generated, run **Generate Bitstream**.
 
-39. Connect the M2S010-MKR-KIT to a computer with a USB cable. Choose **Run
-PROGRAM Action** to load the configuration onto the board.
+39. Near the bottom of the Design Flow pane, select **Configure Firmware Cores**.
 
-40. Near the bottom of the Design Flow pane, select **Configure Firmware Cores**.
-
-41. Make sure all the available firmware is selected for generation. There
+40. Make sure all the available firmware is selected for generation. There
 should be one for each peripheral enabled at the beginning. Libero will ask to
 download any cores that are not already present on the computer.
 
-42. From the Design Flow pane, choose **Export Firmware**. Choose a location for
+41. From the Design Flow pane, choose **Export Firmware**. Choose a location for
 the export and set the Software IDE to **SoftConsole 4.0**. This automatically
 selects the **Export hardware configuration and firmware drivers** setting.
+
+### Programming the FPGA using Libero
+
+1. Connect the M2S010-MKR-KIT to your computer using a USB cable.
+
+2. Choose **Run PROGRAM Action** from the Design Flow pane to load the
+configuration onto the board.
+
+3. Make sure the report appearing in the **Reports** window returns a success.
+
+### Exporting the bitstream for programming using FlashPro
+
+Follow these steps:
+
+1. In the Design Flow pane, double-click **Export Bitstream** under **Handoff
+Design for Production**.
+
+2. The Export Bitstream window will appear. Select a location where the file should
+be exported to and make sure **STAPL** is selected. You may optionally add a suffix
+for the name by typing in some text in the text box. Here, we chose not to:
+
+[[img/libero-export-firmware.png|libero-export-firmware.png]]
+
+3. Click **OK**. After a while, the bitstream is exported into a STAPL (.stp) file
+to the location of your choice. This STAPL file can be used by anyone to program
+the bitstream using FlashPro.
+
+4. Make sure the report appearing in the **Reports** window returns a success.
 
 ## Firmware design using SoftConsole
 
