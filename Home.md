@@ -219,8 +219,8 @@ Follow these steps:
 Design for Production**.
 
 2. The Export Bitstream window will appear. Select a location where the file should
-be exported to and make sure **STAPL** is selected. You may optionally add a suffix
-for the name by typing in some text in the text box. Here, we chose not to:
+be exported to and make sure **STAPL** and **Fabric** are ticked. You may optionally
+add a suffix for the name by typing in some text in the text box.
 
 [[img/libero-export-firmware.png|libero-export-firmware.png]]
 
