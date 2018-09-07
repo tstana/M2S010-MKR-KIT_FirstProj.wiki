@@ -46,12 +46,14 @@ can be followed
 
 ## Resources
 
-- [M2S010-MKR-KIT](https://www.digikey.com/product-detail/en/microsemi-corporation/M2S010-MKR-KIT/1100-1288-ND/6709124)
-- Microsemi Libero SoC v11.9
-- Microsemi SoftConsole v5.3
-
-The schematics for the board can be downloaded from Digikey:
+The schematics for the M2S010-MKR-KIT board can be downloaded from Digikey:
 - [M2S010-MKR-KIT Schematics](https://www.digikey.com/eewiki/download/attachments/64422068/DIGIKEY%20MAKER%20KIT%20REVA1_0_20170606.pdf)
+
+The various tools can be obtained from Microsemi's website:
+
+- [Microsemi Libero SoC v11.9](https://www.microsemi.com/product-directory/design-resources/1750-libero-soc#downloads)
+- [Microsemi SoftConsole v5.3](https://www.microsemi.com/product-directory/design-tools/4879-softconsole#downloads)
+- [Microsemi FlashPro v11.9](https://www.microsemi.com/product-directory/programming/4977-flashpro#software)
 
 Software and firmware files, for reference:
 - [MSS firmware project files](https://github.com/tstana/M2S010-MKR-KIT_FirstProj)
