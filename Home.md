@@ -9,7 +9,7 @@
 
 * [[Gateware design using Libero SoC|home#gateware-design-using-libero-soc]]
   * [[Programming the FPGA using Libero|home#programming-the-fpga-using-libero]]
-  * [[Exporting the bitstream for programming using FlashPro|home#Exporting-the-bitstream-for-programming-using-flashpro]]
+  * [[Exporting the bitstream for programming using FlashPro|home#exporting-the-bitstream-for-programming-using-flashpro]]
 
 * [[Firmware design using SoftConsole|home#firmware-design-using-softconsole]]
   * [[Programming the FPGA using FlashPro|home#programming-the-fpga-using-flashpro]]
