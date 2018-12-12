@@ -2,18 +2,18 @@
 
 ## Contents
 
-* [[Introduction|home#introduction]]
-  * [[Use-cases|home#use-cases]]
+* [Introduction](#introduction)
+  * [Use-cases](#use-cases)
 
-* [[Resources|home#resources]]
+* [Resources](#resources)
 
-* [[Gateware design using Libero SoC|home#gateware-design-using-libero-soc]]
-  * [[Programming the FPGA using Libero|home#programming-the-fpga-using-libero]]
-  * [[Exporting the bitstream for programming using FlashPro|home#exporting-the-bitstream-for-programming-using-flashpro]]
+* [Gateware design using Libero SoC](#gateware-design-using-libero-soc)
+  * [Programming the FPGA using Libero](#programming-the-fpga-using-libero)
+  * [Exporting the bitstream for programming using FlashPro](#exporting-the-bitstream-for-programming-using-flashpro)
 
-* [[Firmware design using SoftConsole|home#firmware-design-using-softconsole]]
-  * [[Programming the FPGA using FlashPro|home#programming-the-fpga-using-flashpro]]
-  * [[Creating your first Softconsole project|home#creating-your-first-softconsole-project]]
+* [Firmware design using SoftConsole|home#firmware-design-using-softconsole](#firmware-design-using-softconsole)
+  * [Programming the FPGA using FlashPro](#programming-the-fpga-using-flashpro)
+  * [Creating your first Softconsole project](#creating-your-first-softconsole-project)
 
 ## Introduction
 
