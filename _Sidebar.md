@@ -1,0 +1,1 @@
+[[img/kth-logo.png]]
