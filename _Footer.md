@@ -1,1 +1,1 @@
-Theodor-Adrian Stana / Sep. 2018
+Theodor-Adrian Stana / Dec. 2018
