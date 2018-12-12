@@ -474,4 +474,4 @@ The next time debug runs, code will be downloaded to the eNVM and will start exe
 upon subsequent power-ups.
 
 _NB: The linker script shown here is a demonstration for the example project. For your
-own project, a release build should be compiled and downloaded to the eNVM instead of the._
+own project, a release build should be compiled and downloaded to the eNVM._
