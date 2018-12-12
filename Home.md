@@ -13,7 +13,8 @@
 
 * [Firmware design using SoftConsole|home#firmware-design-using-softconsole](#firmware-design-using-softconsole)
   * [Programming the FPGA using FlashPro](#programming-the-fpga-using-flashpro)
-  * [Creating your first Softconsole project](#creating-your-first-softconsole-project)
+  * [Creating your first SoftConsole project](#creating-your-first-softconsole-project)
+  * [Programming the eNVM from SoftConsole](#programming-the-envm-from-softconsole)
 
 ## Introduction
 
@@ -447,3 +448,30 @@ then they will be turned on and off sequentially.
 30. Play around in the code to see changes taking effect. For example, change the
 division factor in the `delay()` function, build and debug the project again. Note
 that the build step is necessary prior to debugging.
+
+## Programming the eNVM from SoftConsole
+
+In order to have the firmware running on startup, it must be programmed into the eNVM
+(embedded non-volatile memory) of the SmartFusion2 FPGA. This is done by simply changing
+the linker script in step 17 above to the eNVM linker script,
+
+`debug-in-microsemi-smartfusion2-envm.ld`
+
+The full process to do this follows:
+
+1. Right-click the project in the Project Explorer pane and click **Properties**.
+
+2. In the Properties window that opens up, navigate to **C/C++ Build > Settings**.
+
+3. In the **Tool Settings** tab, navigate to **GNU ARM Cross C Linker > General**
+and click the **Add** button under **Script files (-T)**.
+
+4. In the window that opens up, add the relative path to the linker script:
+
+`../firmware/CMSIS/startup_gcc/debug-in-microsemi-smartfusion2-envm.ld`
+
+The next time debug runs, code will be downloaded to the eNVM and will start executing
+upon subsequent power-ups.
+
+_NB: The linker script shown here is a demonstration for the example project. For your
+own project, a release build should be compiled and downloaded to the eNVM instead of the._
