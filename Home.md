@@ -11,7 +11,7 @@
   * [Programming the FPGA using Libero](#programming-the-fpga-using-libero)
   * [Exporting the bitstream for programming using FlashPro](#exporting-the-bitstream-for-programming-using-flashpro)
 
-* [Firmware design using SoftConsole|home#firmware-design-using-softconsole](#firmware-design-using-softconsole)
+* [Firmware design using SoftConsole](#firmware-design-using-softconsole)
   * [Programming the FPGA using FlashPro](#programming-the-fpga-using-flashpro)
   * [Creating your first SoftConsole project](#creating-your-first-softconsole-project)
   * [Programming the eNVM from SoftConsole](#programming-the-envm-from-softconsole)
